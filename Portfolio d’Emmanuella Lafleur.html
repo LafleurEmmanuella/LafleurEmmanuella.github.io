@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio d’Emmanuella Lafleur</title>
+<meta name="claude:search" content="Portfolio d’une étudiante en développement front-end : une page présentant trois projets, avec captures d’écran, contributions, technologies et contacts.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5fb;--ink:#221d3d;--accent:#5b3fc4;--box:#e6e2f6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#17142a;--ink:#efecfa;--accent:#b7a4ff;--box:#282342;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:72rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(2.4rem,9vw,4.5rem);line-height:1;margin:0 0 1rem;color:var(--accent)}
+h2{font-size:1.8rem;margin:0 0 .25rem}
+section{margin-top:4rem}
+.shots{display:grid;grid-template-columns:1fr;gap:1.5rem}
+.shot{background:var(--box);border-radius:.5rem;padding:.75rem;text-align:center}
+.shot img{display:block;width:100%;height:auto;margin-top:.5rem}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Emmanuella Lafleur</h1>
+<p>Étudiante en développement d’applications à Montréal. Je cherche un stage en développement front-end, du 15 mars au 7 mai 2027.</p>
+
+<section>
+<h2>RichCook</h2>
+<p>Application Web collaborative de cuisine qui aide à réduire le gaspillage alimentaire.</p>
+<p><strong>Ma part :</strong> les interfaces pour créer une cuisine, ajouter des ingrédients, rejoindre une cuisine par code et se connecter avec GitHub. Aussi : idée du projet, Scrum Master du sprint 1, PostgreSQL et tests.</p>
+<p>React, Node.js, Express, PostgreSQL, Socket.IO</p>
+<div class="shots">
+  <div class="shot">Page visiteur <img src="richcook-1.png" alt="Page visiteur de RichCook"></div>
+  <div class="shot">Page de connexion <img src="richcook-2.png" alt="Page de connexion de RichCook"></div>
+  <div class="shot">Les cuisines <img src="richcook-3.png" alt="Les cuisines dans RichCook"></div>
+</div>
+</section>
+
+<section>
+<h2>Individuality</h2>
+<p>Jeu de cartes multijoueur en ligne, réalisé en équipe de 4.</p>
+<p><strong>Ma part :</strong> une interface au style fantasy (polices, couleurs, arrière-plans) et la communication en temps réel.</p>
+<p>React, Socket.IO</p>
+<div class="shots">
+  <div class="shot">Page de connexion <img src="individuality-1.png" alt="Page de connexion d’Individuality"></div>
+  <div class="shot">Salon de jeu <img src="individuality-2.png" alt="Salon de jeu d’Individuality"></div>
+  <div class="shot">Création de partie <img src="individuality-3.png" alt="Création d’une partie d’Individuality"></div>
+</div>
+</section>
+
+<section>
+<h2>Smart Piggy</h2>
+<p>Tirelire intelligente qui initie les enfants à l’épargne.</p>
+<p><strong>Ma part :</strong> l’idée, la reconnaissance des gestes, le montage électronique et le design du prototype.</p>
+<p>Arduino (C++), Python, MediaPipe</p>
+<div class="shots" style="max-width:50rem">
+  <div class="shot">Photo du prototype <img src="smart.jpeg" alt="Prototype de Smart Piggy"></div>
+</div>
+</section>
+
+<section>
+<h2>Me contacter</h2>
+<p><a href="mailto:emmalafleur.77@gmail.com">emmalafleur.77@gmail.com</a><br>
+<a href="https://github.com/LafleurEmmanuella">Mon GitHub</a><br>
+<a href="https://www.linkedin.com/in/emmanuella-lafleur">Mon LinkedIn</a></p>
+</section>
+</main>
+</body>
+</html>
